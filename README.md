@@ -1,5 +1,7 @@
 # Voice Chat Mic Toggle
 
+[![Support me on Boosty](https://img.shields.io/badge/Support_me-Boosty-F15F2C?logo=boosty&logoColor=white)](https://boosty.to/glam_ardor?utm_source=git&utm_medium=readme&utm_campaign=voice-chat-mic-toggle)
+
 A client-side add-on for [Simple Voice Chat](https://modrinth.com/plugin/simple-voice-chat) that turns the push-to-talk and whisper keys into switches: press once to start talking, press again to stop.
 
 ## What it does
@@ -31,3 +33,9 @@ Nothing is needed on the server.
 ## License
 
 LGPL-3.0-or-later.
+
+## Links
+
+This mod is free. If you like it, [support me on Boosty](https://boosty.to/glam_ardor?utm_source=git&utm_medium=readme&utm_campaign=voice-chat-mic-toggle): it helps me keep making new ones. My Figura avatars live there too.
+
+[Boosty](https://boosty.to/glam_ardor?utm_source=git&utm_medium=readme&utm_campaign=voice-chat-mic-toggle) · [Modrinth](https://modrinth.com/user/Glam_Ardor) · [GitHub](https://github.com/GlamArdor) · [Codeberg](https://codeberg.org/Glam_Ardor) · [Discord](https://discord.com/users/276416041188458499)
